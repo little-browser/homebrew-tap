@@ -9,8 +9,8 @@ cask "little-browser" do
   arch arm: "arm64", intel: "x64"
 
   on_arm do
-    version "157.0.8103.78-5"
-    sha256 "89e65a26df765ff609875e0bfcd5bee49544106d7f067ee03bd9dec6695564e9"
+    version "157.0.8103.78-7"
+    sha256 "3a3b07e3465f652d482554339f1fd66963e331d91cdd990b02b25a95b75851b5"
   end
 
   url "https://downloads.littlebrowser.app/#{version}/LittleBrowser-#{version}-macos-#{arch}.dmg"
@@ -23,7 +23,7 @@ cask "little-browser" do
     strategy :json do |json|
       json["releases"]&.map do |release|
         next unless release["files"]&.any? do |file|
-          file["platform"] == "macos" && file["arch"] == arch
+          file["platform"] == "macos" && file["arch"] == arch && file["update"]
         end
 
         release["version"]
