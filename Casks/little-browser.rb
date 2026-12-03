@@ -9,8 +9,8 @@ cask "little-browser" do
   arch arm: "arm64", intel: "x64"
 
   on_arm do
-    version "158.0.8127.88-2"
-    sha256 "8a479029d46b518d48ad597d9db7efb33ce5d831b2de78e91db3d2c69c90da09"
+    version "158.0.8127.107-1"
+    sha256 "c740dbd9759df0923cdcfa434d44d7f9f5c1705f3c9de633cb74bd0199296421"
   end
 
   url "https://downloads.littlebrowser.app/#{version}/LittleBrowser-#{version}-macos-#{arch}.dmg"
