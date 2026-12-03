@@ -12,6 +12,10 @@ cask "little-browser" do
     version "158.0.8127.107-2"
     sha256 "b736178b58a7e21f741e523ebb709584aa3494a5bceaad88ac8030693b67a749"
   end
+  on_intel do
+    version "158.0.8127.107-2"
+    sha256 "7d46711ca2978633bcba24da452e8058ecae438afb2bcbbb8c61799205906f06"
+  end
 
   url "https://downloads.littlebrowser.app/#{version}/LittleBrowser-#{version}-macos-#{arch}.dmg"
   name "Little Browser"
@@ -32,7 +36,6 @@ cask "little-browser" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Little Browser.app"
