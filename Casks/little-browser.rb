@@ -13,8 +13,8 @@ cask "little-browser" do
     sha256 "05f3a0f05a37b8b6e226efdddfca72e4e2e1e4af2086ae01bcb24bcf9ab47aa2"
   end
   on_intel do
-    version "159.0.8154.58-1"
-    sha256 "179daa9a70ffaed0e47b9e323caa761a33da3d6724715f5e7c9a62cd629e325f"
+    version "159.0.8154.58-4"
+    sha256 "9d1e21d6c48281eb10e9aba56f7ce7c808567c65decaea48015214c35ec2b162"
   end
 
   url "https://downloads.littlebrowser.app/#{version}/LittleBrowser-#{version}-macos-#{arch}.dmg"
