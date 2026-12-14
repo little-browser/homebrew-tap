@@ -9,8 +9,8 @@ cask "little-browser" do
   arch arm: "arm64", intel: "x64"
 
   on_arm do
-    version "159.0.8154.58-3"
-    sha256 "8792a78158af4016d9addf8e1a8a784caaee7077af340523db8b421a9c4e69a9"
+    version "159.0.8154.58-4"
+    sha256 "05f3a0f05a37b8b6e226efdddfca72e4e2e1e4af2086ae01bcb24bcf9ab47aa2"
   end
   on_intel do
     version "159.0.8154.58-1"
